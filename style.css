@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Display:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Dubai', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: 100vh;
+    background: rgb(255, 94, 0);
+}
+.wrapper {
+    position: absolute;
+    border: 5px solid blueviolet;
+    border-radius: 10px;
+    height: 60pc;
+    width: 70pc;
+    background: #ffffff;
+    color: rgb(0, 0, 0);
+    display: table-column;
+}
+.up {
+    display: flex;
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+    height: 50px;
+}
+.site {
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    padding-top: 0px;
+}
+.site p {
+    padding-left:10px;
+    padding-top: 3px;
+    margin-right: 293px;
+}
+.site i {
+    padding-left: 0px;
+    padding-top: 40px;
+    margin-left: 25px;
+}
+.fa-solid.fa-rocket {
+    background-color: rgb(255, 94, 0);
+    border-radius: 20%;
+    display: flex;
+    justify-content: center;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    width: 30px;
+    height: 30px;
+    font-size: 18px;
+    align-items: center;
+}
+.links {
+    margin-right:293px;
+    padding-top: 10px;
+}
+.links a{
+    padding-inline:15px;
+    text-decoration: none;
+    color: black;
+}
+.up button {
+    height: 30px;
+    margin-top: 9px;
+    width: 80px;
+    border-radius: 8px;
+    background-color: rgb(255, 94, 0);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+.middle {
+    height: 40pc;
+     background-color: rgb(239, 240, 201);
+    padding-left: 230px;
+    padding-top: 200px;
+}
+.middle h1 {
+    font-size: 60px;
+}
+.middle p{
+    padding-left: 80px;
+    font-size: 18px;
+}
+.pp p{
+     padding-left: 270px;
+}
+.btn {
+    display: flex;
+    margin-left: 205px;
+}
+.btn button {
+    width: 123px;
+    height: 40px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+.first button {
+    background-color:  rgb(255, 94, 0);
+    color: white;
+    margin-right: 8px;
+}
+.down {
+    display: flex;
+    margin-left: 25px;
+}
+.boxes {
+    align-items: center;
+    display: flex;
+}
+.down .container {
+    padding-top: 0px;
+    background-color:  rgb(239, 240, 201);
+    border-radius: 10px;
+    height: 185px;
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    width: 330px;
+}
+.container i {
+    padding-top: 30px;
+    display: flex;
+    padding-left: 8px;
+    margin-top: 25px;
+    font-size: 20px;
+    margin-left: 25px;
+    background-color: rgb(245, 182, 145);
+    border-radius: 5px;
+    display: flex;
+    width: 35px;
+    height: 35px;
+    font-size: 20px;
+}
+.fa-solid.fa-shield-halved {
+    padding-top: 10px;
+    padding-right: 10px;
+}
+.fa-solid.fa-gauge-high {
+    padding-top: 10px;
+    padding-right: 10px;
+}
+.fa-solid.fa-florin-sign {
+    padding-top: 10px;
+    padding-right: 10px; 
+}
+.container p {
+    padding-top:13px;
+    display: flex;
+    padding-left: 25px;
+    font-size: 23px;
+}
+.container h5 {
+    padding-left:25px;
+    font-size: 15px;
+    padding-top: 5px;
+}
+.down .kaid {
+    margin-right: 30px;
+} 
+.down .iba {
+    margin-right: 30px;
+
+}
